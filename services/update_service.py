@@ -9,7 +9,7 @@ from PyQt6.QtCore import QThread, pyqtSignal
 
 import config
 
-GITHUB_OWNER = "PLACEHOLDER_OWNER"  # replace with your GitHub username
+GITHUB_OWNER = "aldini007"  # replace with your GitHub username
 GITHUB_REPO = "SugarPapi2"
 API_URL = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/releases/latest"
 
